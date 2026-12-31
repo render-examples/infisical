@@ -42,7 +42,7 @@ flowchart LR
   user["Browser / CLI / SDK"] --> app["infisical"]
   app --> db[("infisical-db")]
   app --> kv[("infisical-kv")]
-  hub["Docker Hub: infisical/infisical:v0.167.6"] --> app
+  hub["Docker Hub: infisical/infisical:v0.167.32"] --> app
 ```
 
 ### How It Works
